@@ -4,7 +4,7 @@
 
 # SiliconScan
 
-SiliconScan checks the health of your PC, watches its live sensors, measures how fast it is, and stress tests its stability. It is one portable Windows app with no installer: a single .exe file, run as administrator so it can read the hardware properly.
+SiliconScan is a single toolkit for diagnosing, benchmarking and stress testing your PC. It checks system health, watches live sensors, measures performance, stress-tests for stability and carries repair tools.
 
 ![The SiliconScan Health page](assets/health.png)
 
